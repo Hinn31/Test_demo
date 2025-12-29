@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test UI</title>
+</head>
+<body>
+
+<h1 id="title">Hello</h1>
+<button id="btn">Click me</button>
+
+<script>
+  document.getElementById('btn').addEventListener('click', () => {
+    document.getElementById('title').innerText = 'Clicked!';
+  });
+</script>
+
+</body>
+</html>
